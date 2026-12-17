@@ -1,5 +1,5 @@
 class Component extends DCLogic {
-  constructor(p) { super(p); this.state = { open: 0, mode: 'front' }; }
+  constructor(p) { super(p); this.state = { open: -1, mode: 'front' }; }
   renderVals() {
     const F = [["Fiyat neye göre belirlenir?", "Ölçü, malzeme, aydınlatma tipi ve montaj koşulları fiyatı belirler. Keşiften sonra yazılı teklif hazırlarız."], ["Belediye izni gerekir mi?", "Bulunduğunuz yere ve tabelanın türüne göre değişebilir. Keşif sırasında bu konuyu birlikte değerlendiririz."], ["Ne kadar sürede hazır olur?", "Süre ölçüye, adede ve malzemeye göre değişir. Teklifle birlikte iş takvimini paylaşırız."], ["Mevcut tabelamı yeniletebilir miyim?", "Evet, mevcut tabelanızı inceleyip yenileme ya da LED dönüşümü seçeneklerini sunarız."]];
     const o = this.state.open, m = this.state.mode;
